@@ -11,9 +11,19 @@
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
 
-> 🔒 **Código privado**: sistema interno da Bartz Móveis Planejados. Este repositório apresenta o projeto: problema, arquitetura, regras de negócio e decisões técnicas. Posso demonstrar o código em entrevista.
+> 🔒 **Código privado**: sistema interno da Bartz Móveis Planejados. Este repositório apresenta o projeto: problema, arquitetura, regras de negócio, decisões técnicas e telas. Posso demonstrar o código em entrevista.
 
 </div>
+
+---
+
+## 📸 Telas
+
+> API rodando localmente com bancos em memória (H2) no lugar do DB2 e do MySQL, com pedidos fictícios.
+
+| Endpoints no Swagger | Busca de pedido pelo Swagger |
+|---|---|
+| ![Swagger](assets/swagger.png) | ![Busca](assets/busca-pedido.png) |
 
 ---
 
